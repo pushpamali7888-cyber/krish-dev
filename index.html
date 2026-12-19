@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krish Dev — Frontend Developer</title>
+  <meta name="description" content="Krish Dev is an emerging frontend developer and web designer who builds modern, responsive websites. Design. Develop. Create.">
+  <meta name="theme-color" content="#0e0e10">
+  <!-- Inline SVG favicon so there is no missing-file request -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0e10'/%3E%3Crect x='8' y='8' width='16' height='16' fill='none' stroke='%23c8f542' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="KRISH DEV, back to top">
+        <span class="brand-mark" aria-hidden="true"></span>KRISH DEV
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-role">Frontend Developer &amp; Web Designer</p>
+          <h1 id="hero-title">I Build Digital Experiences That Make Businesses Stand Out.</h1>
+          <p class="hero-intro">I'm Krish, an emerging frontend developer who enjoys turning ideas into clean, responsive websites. I'm learning fast, building real projects and sharing the code openly.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View My Work</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+          <p class="hero-tagline">Design. Develop. Create.</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 480 480" focusable="false">
+            <defs>
+              <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/>
+                <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="glowLime" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#c8f542" stop-opacity=".28"/>
+                <stop offset="1" stop-color="#c8f542" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle cx="300" cy="170" r="190" fill="url(#glowPurple)"/>
+            <circle cx="170" cy="330" r="150" fill="url(#glowLime)"/>
+
+            <!-- Three stacked "screens": design, develop, create -->
+            <g class="layer layer-a"><rect x="70" y="90" width="260" height="190" rx="4" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="1.5"/>
+              <line x1="70" y1="122" x2="330" y2="122" stroke="#ffffff" stroke-opacity=".22" stroke-width="1.5"/>
+              <circle cx="88" cy="106" r="4" fill="#ffffff" fill-opacity=".3"/><circle cx="104" cy="106" r="4" fill="#ffffff" fill-opacity=".3"/>
+            </g>
+            <g class="layer layer-b"><rect x="130" y="150" width="260" height="190" rx="4" fill="#0e0e10" fill-opacity=".72" stroke="#8b5cf6" stroke-width="2"/>
+              <line x1="156" y1="196" x2="290" y2="196" stroke="#8b5cf6" stroke-opacity=".8" stroke-width="10" stroke-linecap="round"/>
+              <line x1="156" y1="224" x2="350" y2="224" stroke="#ffffff" stroke-opacity=".25" stroke-width="6" stroke-linecap="round"/>
+              <line x1="156" y1="244" x2="320" y2="244" stroke="#ffffff" stroke-opacity=".25" stroke-width="6" stroke-linecap="round"/>
+            </g>
+            <g class="layer layer-c"><rect x="190" y="210" width="260" height="190" rx="4" fill="#0e0e10" fill-opacity=".8" stroke="#c8f542" stroke-width="2"/>
+              <rect x="216" y="240" width="92" height="30" rx="2" fill="#c8f542"/>
+              <line x1="216" y1="298" x2="410" y2="298" stroke="#ffffff" stroke-opacity=".3" stroke-width="6" stroke-linecap="round"/>
+              <line x1="216" y1="318" x2="370" y2="318" stroke="#ffffff" stroke-opacity=".3" stroke-width="6" stroke-linecap="round"/>
+              <line x1="216" y1="338" x2="390" y2="338" stroke="#ffffff" stroke-opacity=".3" stroke-width="6" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div class="split-head reveal">
+          <h2 id="about-title">About me</h2>
+        </div>
+        <div class="split-body">
+          <p class="lead reveal">I'm an emerging frontend developer who enjoys creating modern, responsive websites.</p>
+          <p class="reveal">I'm early in my journey, and I'm building the foundations properly: semantic HTML, clean CSS and readable JavaScript. I learn best by making things, so I design and build complete website concepts from scratch and publish the code on GitHub.</p>
+          <p class="reveal">I care about how a site looks, but also about how it feels to use: clear layout, comfortable spacing and pages that work on a phone as well as a large screen.</p>
+          <dl class="facts reveal">
+            <div><dt>Focus</dt><dd>Modern, responsive websites</dd></div>
+            <div><dt>Toolkit</dt><dd>HTML, CSS and JavaScript</dd></div>
+            <div><dt>Work so far</dt><dd>Two self-initiated concept projects</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container split">
+        <div class="split-head reveal">
+          <h2 id="skills-title">Skills</h2>
+          <p class="muted">The tools I use and the ones I'm still learning. I'd rather be honest about where I am than oversell it.</p>
+        </div>
+        <div class="split-body">
+          <ul class="skill-list">
+            <li class="skill reveal">
+              <span class="skill-name">HTML5</span>
+              <span class="skill-note">Semantic page structure and accessible markup</span>
+              <span class="tag tag-using">Using</span>
+            </li>
+            <li class="skill reveal">
+              <span class="skill-name">CSS3</span>
+              <span class="skill-note">Layout with Flexbox and Grid, custom properties, transitions</span>
+              <span class="tag tag-using">Using</span>
+            </li>
+            <li class="skill reveal">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-note">Page interactions, menus and DOM basics</span>
+              <span class="tag tag-learning">Learning</span>
+            </li>
+            <li class="skill reveal">
+              <span class="skill-name">Responsive Web Design</span>
+              <span class="skill-note">Layouts that adapt from mobile to desktop</span>
+              <span class="tag tag-using">Using</span>
+            </li>
+            <li class="skill reveal">
+              <span class="skill-name">UI/UX Fundamentals</span>
+              <span class="skill-note">Hierarchy, spacing, typography and readability</span>
+              <span class="tag tag-learning">Learning</span>
+            </li>
+            <li class="skill reveal">
+              <span class="skill-name">Git and GitHub</span>
+              <span class="skill-note">Version control and publishing projects</span>
+              <span class="tag tag-learning">Learning</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="projects-title">Featured projects</h2>
+          <p class="muted">Both projects are self-initiated concepts for fictional businesses. They're practice pieces, not client work.</p>
+        </div>
+
+        <ol class="project-list">
+          <!-- Project 01 -->
+          <li class="project reveal">
+            <a class="preview preview-clearhome" href="https://pushpamali7888-cyber.github.io/clearhome-cleaning-demo/" target="_blank" rel="noopener noreferrer" aria-label="Open the ClearHome Cleaning live demo (opens in a new tab)">
+              <span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mock" role="img" aria-label="Illustration of the ClearHome Cleaning homepage: a pale hero with a headline, a button and three service tiles">
+                <span class="mock-nav"><b></b><em></em><em></em><em></em></span>
+                <span class="mock-hero">
+                  <span class="bar bar-lg"></span><span class="bar bar-lg short"></span>
+                  <span class="bar bar-sm"></span>
+                  <span class="mock-btn"></span>
+                </span>
+                <span class="mock-tiles"><i></i><i></i><i></i></span>
+              </span>
+            </a>
+            <div class="project-info">
+              <p class="project-kind">Project 01 · Self-initiated fictional concept</p>
+              <h3>ClearHome Cleaning</h3>
+              <p>A modern website concept for a fictional professional cleaning company.</p>
+              <ul class="tech" aria-label="Technologies used">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-strong" href="https://pushpamali7888-cyber.github.io/clearhome-cleaning-demo/" target="_blank" rel="noopener noreferrer">Live Demo <span class="sr-only">of ClearHome Cleaning (opens in a new tab)</span></a>
+                <a class="link-quiet" href="https://github.com/pushpamali7888-cyber/clearhome-cleaning-demo" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">repository for ClearHome Cleaning (opens in a new tab)</span></a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Project 02 -->
+          <li class="project reveal">
+            <a class="preview preview-evergreen" href="https://pushpamali7888-cyber.github.io/evergreen-landscaping-demo/" target="_blank" rel="noopener noreferrer" aria-label="Open the Evergreen Landscaping live demo (opens in a new tab)">
+              <span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mock" role="img" aria-label="Illustration of the Evergreen Landscaping homepage: a cream editorial hero with a serif headline and a row of garden image blocks">
+                <span class="mock-nav"><b></b><em></em><em></em><em></em></span>
+                <span class="mock-hero">
+                  <span class="bar bar-lg"></span><span class="bar bar-lg short"></span>
+                  <span class="bar bar-sm"></span>
+                </span>
+                <span class="mock-gallery"><i></i><i></i><i></i><i></i></span>
+              </span>
+            </a>
+            <div class="project-info">
+              <p class="project-kind">Project 02 · Self-initiated fictional concept</p>
+              <h3>Evergreen Landscaping</h3>
+              <p>A premium editorial website concept for a fictional landscaping and garden design studio.</p>
+              <ul class="tech" aria-label="Technologies used">
+                <li>HTML5</li><li>CSS3</li><li>Responsive layout</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-strong" href="https://pushpamali7888-cyber.github.io/evergreen-landscaping-demo/" target="_blank" rel="noopener noreferrer">Live Demo <span class="sr-only">of Evergreen Landscaping (opens in a new tab)</span></a>
+                <a class="link-quiet" href="https://github.com/pushpamali7888-cyber/evergreen-landscaping-demo" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">repository for Evergreen Landscaping (opens in a new tab)</span></a>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="process-title">My process</h2>
+          <p class="muted">A simple workflow I follow on every project.</p>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Understand the idea</h3>
+            <p>Work out what the site is for, who will use it and what they need to do.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Plan the design</h3>
+            <p>Sketch the layout, pick colours and type, and decide what comes first on the page.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Develop the website</h3>
+            <p>Build it with clean HTML, organised CSS and simple JavaScript.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Test responsiveness</h3>
+            <p>Check it on phone, tablet and desktop widths, and with the keyboard.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">5</span>
+            <h3>Improve and deliver</h3>
+            <p>Fix what testing found, polish the details and publish it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container split">
+        <div class="split-head reveal">
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <div class="split-body">
+          <p class="lead reveal">The best way to reach me right now is through GitHub.</p>
+          <p class="reveal">You can see all my code there, and follow along as I learn and build more projects.</p>
+          <div class="contact-actions reveal">
+            <a class="btn btn-primary" href="https://github.com/pushpamali7888-cyber" target="_blank" rel="noopener noreferrer">Visit my GitHub <span class="sr-only">(opens in a new tab)</span></a>
+            <button class="btn btn-ghost" type="button" id="copy-link" data-copy="https://github.com/pushpamali7888-cyber">Copy GitHub link</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>KRISH DEV</a>
+        <p class="muted">Design. Develop. Create.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://github.com/pushpamali7888-cyber" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">(opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+      <p class="copyright">&copy; <span id="year">2026</span> Krish Dev. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
